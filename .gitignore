@@ -1,0 +1,42 @@
+# Secrets and machine-specific config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.credentials
+credentials.json
+# Runtime and personal data
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.vling-char.json
+chat-exports/
+uploads/
+backups/
+*.bak
+*.zip
+# Dependencies / generated output
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.cache/
+# Editor, OS, and private tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+.codex/
+.research/
+.workbuddy/
